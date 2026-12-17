@@ -15,6 +15,8 @@ Ward-Beck Systems M400, 1983|16. Wiki page: [M400 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [5 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [11 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Mechanical
